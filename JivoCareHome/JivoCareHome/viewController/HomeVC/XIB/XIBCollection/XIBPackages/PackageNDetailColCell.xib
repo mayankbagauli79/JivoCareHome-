@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PackageNDetailColCell" id="gTV-IL-0wX" customClass="PackageNDetailColCell" customModule="JivoCareHome" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="403" height="194"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="403" height="194"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="P8j-dh-1VR">
+                        <rect key="frame" x="3" y="3" width="397" height="188"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" restorationIdentifier="PackageNDetailTblCell" translatesAutoresizingMaskIntoConstraints="NO" id="S2i-vE-yjl">
+                                <rect key="frame" x="0.0" y="0.0" width="334.33333333333331" height="188"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="S2i-vE-yjl" secondAttribute="height" multiplier="16:9" id="ecd-tT-DWQ"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="S2i-vE-yjl" firstAttribute="top" secondItem="P8j-dh-1VR" secondAttribute="top" id="6Nt-9o-vVk"/>
+                            <constraint firstItem="S2i-vE-yjl" firstAttribute="leading" secondItem="P8j-dh-1VR" secondAttribute="leading" id="KdG-Fc-OsJ"/>
+                            <constraint firstAttribute="trailing" secondItem="S2i-vE-yjl" secondAttribute="trailing" id="fnz-Mk-pPp"/>
+                            <constraint firstAttribute="bottom" secondItem="S2i-vE-yjl" secondAttribute="bottom" id="pO7-rF-cO4"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="P8j-dh-1VR" secondAttribute="bottom" constant="3" id="5w4-0H-Za5"/>
+                <constraint firstItem="P8j-dh-1VR" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="3" id="HIV-kP-BOq"/>
+                <constraint firstAttribute="trailing" secondItem="P8j-dh-1VR" secondAttribute="trailing" constant="3" id="WCO-ZI-fcX"/>
+                <constraint firstItem="P8j-dh-1VR" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="3" id="tJD-LL-aoI"/>
+            </constraints>
+            <size key="customSize" width="403" height="194"/>
+            <connections>
+                <outlet property="imgPackageNDetaills" destination="S2i-vE-yjl" id="l5o-C1-RWK"/>
+            </connections>
+            <point key="canvasLocation" x="202.29007633587784" y="30.281690140845072"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
